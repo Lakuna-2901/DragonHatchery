@@ -6,7 +6,7 @@ import hu.trigary.dragonhatchery.core.ScenarioLogicHolder;
 import hu.trigary.dragonhatchery.util.ConfigHelper;
 import hu.trigary.dragonhatchery.util.DebugLogHandler;
 import hu.trigary.dragonhatchery.util.InvalidConfigException;
-import org.apache.commons.lang.Validate;
+import org.apache.commons.lang3.Validate;
 import org.bstats.bukkit.Metrics;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.configuration.file.YamlConfiguration;

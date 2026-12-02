@@ -3,7 +3,7 @@ package hu.trigary.dragonhatchery.core;
 import hu.trigary.dragonhatchery.DragonHatcheryPlugin;
 import hu.trigary.dragonhatchery.util.ConfigHelper;
 import hu.trigary.dragonhatchery.util.WeightedRandomCollection;
-import org.apache.commons.lang.Validate;
+import org.apache.commons.lang3.Validate;
 import org.bukkit.Material;
 import org.bukkit.Server;
 import org.bukkit.block.BlockState;

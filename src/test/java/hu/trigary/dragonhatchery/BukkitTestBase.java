@@ -34,7 +34,7 @@ public abstract class BukkitTestBase {
 	final void setUp() {
 		server = Mockito.mock(Server.class);
 		Mockito.when(server.getPluginManager())
-				.thenReturn(new SimplePluginManager(server, new SimpleCommandMap(server)));
+				.thenReturn(new SimplePluginManager(server, new SimpleCommandMap(server, new java.util.HashMap<>())));
 		Logger serverLogger = Logger.getLogger("MockServer#" + hashCode());
 		Mockito.when(server.getLogger()).thenReturn(serverLogger);
 		Mockito.when(server.isPrimaryThread()).thenReturn(true);

@@ -39,7 +39,7 @@ scenario:
         block-data: ""
         weight: 65
       rare-loot-box:
-        block-type: cauldron
+        block-type: water_cauldron
         block-data: "[level=3]"
         # The other weight is 65, the sum of the weights is 100.
         # Therefore this weight of 35 stands for a 35% chance for this entry to be chosen.

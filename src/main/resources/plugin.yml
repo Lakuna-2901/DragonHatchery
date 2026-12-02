@@ -3,7 +3,7 @@ version: ${project.version}-${git.commit.id.abbrev}
 description: ${project.description}
 website: ${project.url}
 main: hu.trigary.dragonhatchery.DragonHatcheryPlugin
-api-version: 1.16
+api-version: '1.21'
 
 commands:
   dragonhatchery:
