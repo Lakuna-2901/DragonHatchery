@@ -54,3 +54,16 @@ the plugin's own reload command is executed.
 
 If something goes wrong (due to an invalid config), then no blocks (dragon eggs) will
 spawn. But don't worry, the players who are around when this happens are logged.
+
+---
+
+## Revival port — Paper 1.21.1
+
+This repository is an unofficial revival fork of [Trigary/DragonHatchery](https://github.com/Trigary/DragonHatchery). The original project is no longer maintained for current servers, so it has been ported to **Paper 1.21.1** (Java 21). All credit for the original plugin goes to its original author(s). The original license and copyright notices are preserved unchanged — see `LICENSE` in this repository (license: GPL-3.0).
+
+Current port version: **1.0-lakuna.1** — see [CHANGELOG.md](CHANGELOG.md) for the port's change history.
+
+What changed in the port:
+- Paper API coordinates moved to io.papermc.paper 1.21.1; Java 21; commons-lang replaced with lang3.
+- Default config updated for 1.21 (cauldron[level=3] -> water_cauldron).
+- Test stack updated (Mockito 5 / JUnit 5); all 42 original unit tests pass.
